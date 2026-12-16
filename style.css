@@ -1,14 +1,19 @@
 /*!
 Theme Name: Rebellion
-Theme URI: https://arazgholami.com/themes/rebellion/
-Author: Araz Gholami
-Author URI: https://arazgholami.com/
-Description: A minimal & moden wordpress theme
-Version: 1.0
+Theme URI: https://github.com/arazgray/rebellion
+Author: Araz Gray
+Author URI: https://arazgray.com/
+Author Email: contact@arazgray.com
+Description: The original Rebellion personal journal with a photo header, dual-script typography, and a widget sidebar.
+Version: 2.0.1
+Requires at least: 7.2
+Tested up to: 7.2
+Requires PHP: 8.2
 License: GNU General Public License v3.0
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
-Text Domain: Rebellion
-Tags: one-column, right-sidebar, accessibility-ready, featured-images, rtl-language-support, theme-options, threaded-comments, translation-ready
+Text Domain: rebellion
+Domain Path: /languages
+Tags: two-columns, right-sidebar, featured-images, rtl-language-support, theme-options, threaded-comments, translation-ready
 This theme, like WordPress, is licensed under the GPL.
 Use it to make something cool, have fun, and share what you've learned with others.
 ||==================================================================================||

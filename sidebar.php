@@ -1,14 +1,16 @@
             <div class="sidebar col-lg-8 col-md-8 col-sm-24">
                 <div class="item subscribe">
-                    <a href="/feed"><i class="icon-rss"></i>RSS Feed</a>
-                    <p>Enter your email address in the box below to join my private mail list. I'll send you new posts in minimalist way.</p>
-                    <form method="post" action="<?php bloginfo('home'); ?>/?na=s" onsubmit="return newsletter_check(this)">
-                        <input  class="btn" type="submit" value="Subscribe">
+                    <a href="<?php echo esc_url( get_feed_link() ); ?>"><i class="icon-rss" aria-hidden="true"></i><?php esc_html_e( 'RSS Feed', 'rebellion' ); ?></a>
+                    <?php if ( class_exists( 'Newsletter' ) ) : ?>
+                    <p><?php esc_html_e( "Enter your email address in the box below to join my private mail list. I'll send you new posts in minimalist way.", 'rebellion' ); ?></p>
+                    <form method="post" action="<?php echo esc_url( add_query_arg( 'na', 's', home_url( '/' ) ) ); ?>">
+                        <input class="btn" type="submit" value="<?php esc_attr_e( 'Subscribe', 'rebellion' ); ?>">
                         <div style="overflow: hidden;">
-                           <input class="email tnp-email" type="email" name="ne" required="" placeholder="Your Email">
+                           <input class="email tnp-email" type="email" name="ne" required placeholder="<?php esc_attr_e( 'Your Email', 'rebellion' ); ?>" aria-label="<?php esc_attr_e( 'Your Email', 'rebellion' ); ?>">
                         </div>
-                        <span class="nocharge"> No charge. Unsubscribe anytime.</span>
+                        <span class="nocharge"><?php esc_html_e( 'No charge. Unsubscribe anytime.', 'rebellion' ); ?></span>
                     </form>
+                    <?php endif; ?>
                 </div>
                 <?php dynamic_sidebar( 'sidebar' ); ?>
             </div>

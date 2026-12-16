@@ -1,12 +1,11 @@
 <?php
 
 
-function featuredtoRSS($content) {
-global $post;
-if ( has_post_thumbnail( $post->ID ) ){
-$content = $content . '<div>' . get_the_post_thumbnail( $post->ID, 'medium', array( 'style' => 'margin-bottom: 15px;' ) ) . '</div>';
+function rebellion_feed_thumbnail( $content ) {
+    if ( has_post_thumbnail() && ! post_password_required() ) {
+        $content .= '<div>' . get_the_post_thumbnail( get_the_ID(), 'medium', array( 'style' => 'margin-bottom: 15px;' ) ) . '</div>';
+    }
+    return $content;
 }
-return $content;
-}
-add_filter('the_excerpt_rss', 'featuredtoRSS');
-add_filter('the_content_feed', 'featuredtoRSS');
+add_filter( 'the_excerpt_rss', 'rebellion_feed_thumbnail' );
+add_filter( 'the_content_feed', 'rebellion_feed_thumbnail' );

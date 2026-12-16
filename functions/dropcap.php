@@ -1,88 +1,31 @@
 <?php
-
-function rtlparags($content) {
-
-  if(is_single() || is_home()){
-    $content = str_replace('<p>', '<p dir="auto">', $content);
-    $first = mb_substr($content, 0, 15);
-    $first = mb_substr($first,-1);
-
-    switch ($first) {
-      case "ا":
-          $first="الف";
-          break;
-      case "ج":
-          $first="جیم";
-          break;
-      case "د":
-          $first="دال";
-          break;
-      case "ذال":
-          $first="ذال";
-      case "س":
-          $first="سین";
-          break;
-      case "ش":
-          $first="شین";
-          break;
-      case "ص":
-          $first="صاد";
-          break;
-      case "۱":
-          $first="ضاد";
-          break;
-      case "ط":
-          $first="طا";
-          break;
-      case "ظ":
-          $first="ظا";
-          break;
-      case "ع":
-          $first="عین";
-          break;
-      case "غ":
-          $first="غین";
-          break;
-      case "ف":
-          $first="کاف";
-          break;
-      case "ق":
-          $first="قاف";
-          break;
-      case "گ":
-          $first="گاف";
-          break;
-      case "ل":
-          $first="لام";
-          break;
-      case "م":
-          $first="میم";
-          break;
-      case "ن":
-          $first="نون";
-          break;
-      case "و":
-          $first="واو";
-          break;
-      default:
-          $first=$first;
+function rebellion_dropcap( $content ) {
+    $markup = new WP_HTML_Tag_Processor( $content );
+    while ( $markup->next_tag( 'P' ) ) {
+        if ( null === $markup->get_attribute( 'dir' ) ) {
+            $markup->set_attribute( 'dir', 'auto' );
+        }
     }
-
-    if(!isRTL($first)){
-      $first= "<span class='firstletter'>" . $first . "</span>";
-      $last = mb_substr($content, 15);
-      $last = '<p dir="auto">' . $last;
+    $content = $markup->get_updated_html();
+    if ( ! is_main_query() || ! in_the_loop() || ( ! is_single() && ! is_home() ) ) {
+        return $content;
     }
-    else{
-      $first= "<span class='firstletter'>" . $first . "</span>";
-      $last = $content;
-    }
-    return $first . $last;
-  }
-  else{
-    $content = str_replace('<p>', '<p dir="auto">', $content);
-    return $content;
-  }
-
+    return preg_replace_callback(
+        '/^(\s*<p\b[^>]*>)(\p{L}\p{M}*)/u',
+        static function ( $match ) {
+            $letters = array(
+                'ا' => 'الف', 'ج' => 'جیم', 'د' => 'دال', 'ذ' => 'ذال', 'س' => 'سین',
+                'ش' => 'شین', 'ص' => 'صاد', 'ض' => 'ضاد', 'ط' => 'طا', 'ظ' => 'ظا',
+                'ع' => 'عین', 'غ' => 'غین', 'ف' => 'فا', 'ق' => 'قاف', 'گ' => 'گاف',
+                'ل' => 'لام', 'م' => 'میم', 'ن' => 'نون', 'و' => 'واو',
+            );
+            $letter = $match[2];
+            $rtl = rebellion_is_rtl( $letter );
+            $cap = '<span class="firstletter"' . ( $rtl ? ' aria-hidden="true"' : '' ) . '>' . esc_html( $letters[ $letter ] ?? $letter ) . '</span>';
+            return $rtl ? $cap . $match[0] : $cap . $match[1];
+        },
+        $content,
+        1
+    ) ?? $content;
 }
-add_filter('the_content', 'rtlparags');
+add_filter( 'the_content', 'rebellion_dropcap', 20 );

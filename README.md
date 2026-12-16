@@ -1,37 +1,27 @@
 # Rebellion
-A minimal &amp; moden wordpress theme
 
-![Screenshot](screenshot.png)
+Rebellion is a personal journal with a wide photo header, red accents, and a widget sidebar. This is the original screenshot, with the header photo from the original site.
 
-## How to Download
-Checkout releases page https://github.com/arazgholami/rebellion/releases
+![Original Rebellion screenshot](screenshot.png)
 
-## Contribution
-Any contribution are welcome.
+## Setup
 
-## Author
-Araz Gholami  
-<https://arazgholami.com>
+Upload the Rebellion ZIP in **Appearance → Themes → Add New → Upload Theme**. If you’re upgrading, keep the theme directory named `rebellion` so WordPress retains its settings and menu assignments.
 
-## License
-Rebellion is licensed under The MIT License. Which means that you can use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the final products. But you always need to state that Araz Gholami is the original author of this theme.
+This build was tested with WordPress 7.2 and PHP 8.5.
 
-## Contact
-Araz Gholami contact@arazgholami.com 
+Under **Appearance → Rebellion**, set the heading, description, contact button, and header image URL. The image in the screenshot was set on the original WordPress site; it was not bundled with the theme. An existing `background` setting is still used.
 
-## Changelogs
-### v1.3 (Dreaming)
-- Add wordpress requirments for publishing in wordpress.org
-### v1.2 (To Do)
-- More options in options page
-- Extract functions as separate plugins
-- Leave-Comment layout based on post direction
-- Add subscription function
-### v1.1
-- Added Optional contact button
-- Fixed responsive layout bugs
-### v1.0
-- Minimal, Moden and Responsive Layout
-- Perfect typography for both rtl and ltr lanuages
-- Minimum size & minimum HTTP request
-- Simple Option page for customization
+Assign menus to **Navigation Menu** and **Footer Menu**. Add widgets to **Sidebar**, or select **Wide** on a page to hide the sidebar. The subscription form is shown when the Newsletter plugin is active.
+
+To switch between English and Persian, use **Settings → General → Site Language**. Post text and menu labels are edited separately.
+
+For a test site, import the sample posts from [`demo/content.xml`](demo/content.xml) under **Tools → Import → WordPress**. The import does not set a header image.
+
+## Author and license
+
+[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [GNU GPL v3.0](LICENSE)
+
+## More themes by Araz Gray
+
+[Nihil](https://github.com/arazgray/nihil) · [Tips](https://github.com/arazgray/tips) · [Grayboy](https://github.com/arazgray/grayboy) · [Lightboard](https://github.com/arazgray/lightboard) · [DoNext](https://github.com/arazgray/donext) · [Notepad](https://github.com/arazgray/notepad) · [ClassicWeb](https://github.com/arazgray/classicweb)

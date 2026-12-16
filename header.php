@@ -1,122 +1,54 @@
 <!DOCTYPE html>
-<!-- 
-||  Araz Gholami's Personal Website v1.0
-||  Backend powered by Wordpress v4.9
-||  Ahem copyright in 2017 and past years.
--->
-<html lang="en">
+<html <?php language_attributes(); ?>>
 <head>
-    <meta charset="UTF-8">
-    <title>
-        <?php
-        global $page, $paged;
-        wp_title( '|', true, 'right' );
-        bloginfo( 'name' );
-        $site_description = get_bloginfo( 'description', 'display' );
-        if ( $site_description && ( is_home() || is_front_page() ) )
-            echo "";
-        if ( $paged >= 2 || $page >= 2 )
-            echo ' | ' . sprintf( __( 'Page %s' ), max( $paged, $page ) );
-        ?>
-    </title>
-    <meta name="description" content="<?php bloginfo('description'); ?>">
-    <meta name="keywords" content="Designer, Programmer, Developer">
-    <meta name="author" content="Araz Gholami">
-    <meta name="robots" content="index,follow">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <link rel="profile" href="http://gmpg.org/xfn/11">
-    <link rel="pingback" href="https://arazgholami.com/xmlrpc.php">
-    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/style.css">
-    <link rel="icon" href="<?php echo get_template_directory_uri(); ?>/assets/img/icon.ico" type="image/x-icon">
-    <link rel="alternate" type="application/rss+xml" title="RSS Feed (All)" href="https://arazgholami.com/feed/">
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:description" content="">
-    <meta name="twitter:title" content="Araz Gholami">
-    <!--
-        And now, the end is near
-        And so I face the final curtain
-        My friend, I'll say it clear
-        I'll state my case, of which I'm certain
-        I've lived a life that's full
-        I've traveled each and every highway
-        But more, much more than this
-        I did it my way
-        Regrets, I've had a few
-        But then again, too few to mention
-        I did what I had to do
-        And saw it through without exemption
-        I planned each charted course
-        Each careful step along the byway
-        And more, much more than this
-        I did it my way
-        Yes, there were times, I'm sure you knew
-        When I bit off more than I could chew
-        But through it all, when there was doubt
-        I ate it up and spit it out
-        I faced it all and I stood tall
-        And did it my way
-        I've loved, I've laughed and cried
-        I've had my fill my share of losing
-        And now, as tears subside
-        I find it all so amusing
-        To think I did all that
-        And may I say - not in a shy way
-        Oh no, oh no, not me
-        I did it my way
-        For what is a man, what has he got
-        If not himself, then he has naught
-        To say the things he truly feels
-        And not the words of one who kneels
-        The record shows I took the blows
-        And did it my way
-        Yes, it was my way
-    -->
+    <meta charset="<?php bloginfo( 'charset' ); ?>">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <?php wp_head(); ?>
 </head>
-<body class="<?php echo (isRTL(get_the_title())) ? "rtl" : "ltr"; ?>">
-    <div class="header <?php echo is_home() ? 'home':'' ?>" style="background-image: url('<?php echo get_option("background"); ?>');">
+<body <?php body_class(); ?>>
+    <?php wp_body_open(); ?>
+    <a class="sr-only sr-only-focusable" href="#rebellion-content"><?php esc_html_e( 'Skip to content', 'rebellion' ); ?></a>
+    <?php $background = esc_url_raw( (string) get_option( 'background' ), array( 'http', 'https' ) ); ?>
+    <div class="header<?php echo is_home() ? ' home' : ''; ?>"<?php if ( $background ) : ?> style="<?php echo esc_attr( 'background-image: url("' . str_replace( array( '"', '\\' ), array( '%22', '%5C' ), $background ) . '");' ); ?>"<?php endif; ?>>
         <div class="info container">
-            <h1><?php echo get_option('title'); ?></h1>
-            <?php  
-                if (is_home()) { ?>
-                    <span class="description">
-                    <?php echo get_option('description'); ?>
-                    </span>
-                    
-                    <?php 
-                        if(get_option('contact')==1){
-                            echo "<a href=\"" . get_bloginfo('home') . "/contact\" class=\"btn btn-contact\">Contact Me</a>";
-                        }
-                    ?>   
-                <?php } 
-                     else if (is_single()) { echo "<h2>Articles</h2>";}
-                     else if (is_search()) { echo "<h2>Where there's a will, there's a way</h2>";}
-                     else if (is_archive()) { echo "<h2>Where there's a will, there's a way</h2>";}
-                     else echo "<h2 dir='auto'>". wp_title('', false,'') . "</h2>";
-                ?>
+            <h1><?php echo esc_html( get_option( 'title' ) ?: get_bloginfo( 'name' ) ); ?></h1>
+            <?php if ( is_home() ) : ?>
+                <span class="description">
+                    <?php echo wp_kses_post( get_option( 'description' ) ?: get_bloginfo( 'description' ) ); ?>
+                </span>
+                <?php if ( get_option( 'contact' ) ) : ?>
+                    <a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>" class="btn btn-contact"><?php esc_html_e( 'Contact Me', 'rebellion' ); ?></a>
+                <?php endif; ?>
+            <?php elseif ( is_single() ) : ?>
+                <h2><?php esc_html_e( 'Articles', 'rebellion' ); ?></h2>
+            <?php elseif ( is_search() || is_archive() ) : ?>
+                <h2><?php esc_html_e( "Where there's a will, there's a way", 'rebellion' ); ?></h2>
+            <?php else : ?>
+                <h2 dir="auto"><?php single_post_title(); ?></h2>
+            <?php endif; ?>
         </div>
     </div>
-    <nav class="navbar navbar-inverse">
+    <nav class="navbar navbar-inverse" aria-label="<?php esc_attr_e( 'Navigation Menu', 'rebellion' ); ?>">
       <div class="container container-fluid">
         <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#resnavbar" alt="Menu">
-            <i class="icon-menu"></i>
+          <button type="button" class="navbar-toggle" aria-controls="resnavbar" aria-expanded="false" aria-label="<?php esc_attr_e( 'Menu', 'rebellion' ); ?>">
+            <i class="icon-menu" aria-hidden="true"></i>
           </button>
         </div>
         <div class="collapse navbar-collapse" id="resnavbar">
           <ul class="nav navbar-nav">
-            <li class="navitem first <?php echo is_home() ? "active":"";  ?>"><a href="<?php bloginfo('home'); ?>"><i class="icon-home"></i><span class="hidden">Home</span></a></li>
-            <?php
-               $topMenu = wp_get_nav_menu_items(get_nav_menu_locations()[top]);
-                foreach ($topMenu as $item){
-                    if($post->ID==$item->object_id)
-                    { $status = " active"; }
-                    else{ $status = ""; }
-                    echo "<li class=\"navitem$status\"><a href=\"$item->url\">$item->title <span>$item->post_content</span></a></li>";
-                }
-            ?>
+            <li class="navitem first<?php echo is_home() ? ' active' : ''; ?>"><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><i class="icon-home" aria-hidden="true"></i><span class="sr-only"><?php esc_html_e( 'Home', 'rebellion' ); ?></span></a></li>
+            <?php foreach ( rebellion_menu_items( 'top' ) as $item ) : ?>
+                <?php $active = is_singular() && (int) $item->object_id === get_queried_object_id(); ?>
+                <li class="navitem<?php echo $active ? ' active' : ''; ?>">
+                    <a href="<?php echo esc_url( $item->url ); ?>"<?php echo $active ? ' aria-current="page"' : ''; ?>>
+                        <?php echo esc_html( $item->title ); ?> <span><?php echo esc_html( $item->description ); ?></span>
+                    </a>
+                </li>
+            <?php endforeach; ?>
            </ul>
         </div>
       </div>
     </nav>
-      <div class="content">
+      <div class="content" id="rebellion-content" tabindex="-1">
         <div class="container">

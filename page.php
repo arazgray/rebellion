@@ -1,37 +1,21 @@
-<?php get_header(); ?>
-            <div class="posts col-lg-16 col-md-16 col-sm-24">
+<?php
+get_header();
+$wide = is_page_template( 'page-wide.php' );
+?>
+            <main class="posts <?php echo $wide ? 'col-lg-24' : 'col-lg-16 col-md-16 col-sm-24'; ?>">
                 <section class="item">
-                    <?php if ( have_posts() ) : ?>
-                        <?php while ( have_posts() ) : the_post(); ?>
-                            <!-- <a class="title" href="<?php the_permalink() ?>"><h2 dir="auto"><?php the_title(); ?></h2></a> -->
-                            <?php if ( has_post_thumbnail() ) : ?>
-                                <a href="<?php the_permalink(); ?>" title="<?php the_title_attribute(); ?>">
-                                    <?php the_post_thumbnail(); ?>
-                                </a>
-                                <i class="caption"><?php echo the_post_thumbnail_caption(); ?></i>
-                            <?php endif; ?>
-                            <div class="context <?php echo (isRTL(get_the_title())) ? "rtl" : "ltr" ?>" dir="auto">
-                                <?php 
-                                  if(isRTL(get_the_title())){$continue='ادامه‌ی نوشته';}
-                                  else{ $continue='Read full article';}
-
-                                  the_content($continue);
-                                 
-                                  $link=get_edit_post_link( $id, $context ); 
-								  if($link){ echo "<a href='$link'>Edit</a>"; }
-                                ?>
-                        <?php endwhile; ?>
-                        <div class="navigation">
-                            <?php posts_nav_link(' ', 'Next Posts', 'Previous Posts'); ?>
+                    <?php while ( have_posts() ) : the_post(); ?>
+                        <?php rebellion_featured_image(); ?>
+                        <div class="context<?php echo $wide ? ' wide' : ''; ?> <?php echo rebellion_is_rtl( get_the_title() ) ? 'rtl' : 'ltr'; ?>" dir="auto">
+                            <?php the_content(); ?>
+                            <?php wp_link_pages(); ?>
+                            <?php edit_post_link(); ?>
                         </div>
-                     <?php else : ?>
-                          <h2>404</h2>
-                          <span>There's nothing here. Try search:</span>
-                          <form class="search" action="<?php bloginfo('home'); ?>">
-                            <input type="text" placeholder="Type keywords & press Enter" id="search-input" name="s">
-                          </form>
-                     <?php endif; ?>
+                        <?php if ( comments_open() || get_comments_number() ) : ?>
+                            <div class="comments"><?php comments_template(); ?></div>
+                        <?php endif; ?>
+                    <?php endwhile; ?>
                 </section>
-            </div>
-<?php get_sidebar(); ?>
+            </main>
+<?php if ( ! $wide ) get_sidebar(); ?>
 <?php get_footer(); ?>
