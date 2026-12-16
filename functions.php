@@ -49,6 +49,10 @@ function rebellion_menu_items( $location ) {
     return $id ? ( wp_get_nav_menu_items( $id ) ?: array() ) : array();
 }
 
+function rebellion_header_background() {
+    return get_option( 'background', get_theme_file_uri( 'assets/img/lamp.jpg' ) );
+}
+
 function rebellion_is_rtl( $text ) {
     preg_match( '/\p{L}/u', wp_strip_all_tags( $text ), $first );
     return isset( $first[0] ) && 1 === preg_match( '/[\p{Arabic}\p{Hebrew}]/u', $first[0] );

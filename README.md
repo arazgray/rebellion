@@ -10,13 +10,13 @@ Upload the Rebellion ZIP in **Appearance → Themes → Add New → Upload Theme
 
 This build was tested with WordPress 7.2 and PHP 8.5.
 
-Under **Appearance → Rebellion**, set the heading, description, contact button, and header image URL. The image in the screenshot was set on the original WordPress site; it was not bundled with the theme. An existing `background` setting is still used.
+Under **Appearance → Rebellion**, set the heading, description, contact button, and header image URL. The original lamp photograph is bundled and used when no background has been saved. An existing `background` setting still takes precedence.
 
 Assign menus to **Navigation Menu** and **Footer Menu**. Add widgets to **Sidebar**, or select **Wide** on a page to hide the sidebar. The subscription form is shown when the Newsletter plugin is active.
 
 To switch between English and Persian, use **Settings → General → Site Language**. Post text and menu labels are edited separately.
 
-For a test site, import the sample posts from [`demo/content.xml`](demo/content.xml) under **Tools → Import → WordPress**. The import does not set a header image.
+For a test site, import the sample posts from [`demo/content.xml`](demo/content.xml) under **Tools → Import → WordPress**.
 
 ## Author and license
 

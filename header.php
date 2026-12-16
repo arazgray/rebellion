@@ -8,7 +8,7 @@
 <body <?php body_class(); ?>>
     <?php wp_body_open(); ?>
     <a class="sr-only sr-only-focusable" href="#rebellion-content"><?php esc_html_e( 'Skip to content', 'rebellion' ); ?></a>
-    <?php $background = esc_url_raw( (string) get_option( 'background' ), array( 'http', 'https' ) ); ?>
+    <?php $background = esc_url_raw( (string) rebellion_header_background(), array( 'http', 'https' ) ); ?>
     <div class="header<?php echo is_home() ? ' home' : ''; ?>"<?php if ( $background ) : ?> style="<?php echo esc_attr( 'background-image: url("' . str_replace( array( '"', '\\' ), array( '%22', '%5C' ), $background ) . '");' ); ?>"<?php endif; ?>>
         <div class="info container">
             <h1><?php echo esc_html( get_option( 'title' ) ?: get_bloginfo( 'name' ) ); ?></h1>

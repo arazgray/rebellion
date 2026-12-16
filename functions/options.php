@@ -35,7 +35,7 @@ function rebellion_options_page() {
                 </tr>
                 <tr>
                     <th scope="row"><label for="background"><?php esc_html_e( 'Header Background', 'rebellion' ); ?></label></th>
-                    <td><input class="large-text" type="url" name="background" id="background" value="<?php echo esc_attr( get_option( 'background' ) ); ?>"></td>
+                    <td><input class="large-text" type="url" name="background" id="background" value="<?php echo esc_attr( rebellion_header_background() ); ?>"></td>
                 </tr>
             </table>
             <?php submit_button(); ?>
