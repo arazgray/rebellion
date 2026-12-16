@@ -22,6 +22,8 @@ On a test site, import [`demo/content.xml`](demo/content.xml) via **Tools → Im
 
 ## Upgrading from 1.x
 
+Back up the site and keep the existing `rebellion` directory name. WordPress uses that name to keep theme settings and menu assignments with the theme.
+
 Copy any old theme-specific heading and introduction into the site title and tagline before upgrading. The `top` and `bottom` menu locations, `sidebar` widget area, `Location` post field, Wide template, and `[lastupdate]` shortcode still work. Galleries use WordPress’s native rendering. For an email signup form, add your newsletter plugin’s block or widget to the sidebar.
 
 ## Author and license
