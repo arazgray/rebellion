@@ -1,0 +1,127 @@
+# Copyright (C) 2026 Araz Gray
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-16T21:36:37+00:00\n"
+"Project-Id-Version: Rebellion 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/rebellion\n"
+"X-Domain: rebellion\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Rebellion"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/arazgray/rebellion"
+msgstr ""
+
+#. Description of the theme
+#: style.css:7
+msgid "A personal journal with a full-width photo header, red accents, and a widget sidebar."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://arazgray.com/"
+msgstr ""
+
+#: comments.php:12
+#: comments.php:14
+msgid "Comments"
+msgstr "دیدگاه‌ها"
+
+#: footer.php:3
+#: functions.php:25
+msgid "Footer navigation"
+msgstr "فهرست پابرگ"
+
+#: functions.php:23
+#: header.php:29
+msgid "Primary navigation"
+msgstr "فهرست اصلی"
+
+#: functions.php:25
+msgid "Legacy top menu"
+msgstr "فهرست بالای نسخهٔ پیشین"
+
+#: functions.php:83
+#: sidebar.php:1
+msgid "Sidebar"
+msgstr "نوار کناری"
+
+#: header.php:10
+msgid "Skip to content"
+msgstr "رفتن به محتوا"
+
+#: header.php:25
+msgid "Contact me"
+msgstr "تماس با من"
+
+#: header.php:33
+msgid "Home"
+msgstr "خانه"
+
+#. translators: %s: The visitor's search term.
+#: index.php:16
+#, php-format
+msgid "Search results for: %s"
+msgstr "نتایج جست‌وجوی: %s"
+
+#: index.php:27
+msgid "Untitled"
+msgstr "بدون عنوان"
+
+#: index.php:41
+msgid "Read full article"
+msgstr "خواندن متن کامل"
+
+#: index.php:75
+msgid "Image navigation"
+msgstr "پیمایش تصاویر"
+
+#: index.php:76
+msgid "Previous image"
+msgstr "تصویر پیشین"
+
+#: index.php:77
+msgid "Next image"
+msgstr "تصویر بعدی"
+
+#: index.php:88
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+#: index.php:88
+msgid "Nothing here yet"
+msgstr "هنوز نوشته‌ای نیست"
+
+#: index.php:90
+msgid "Try searching for something else."
+msgstr "عبارت دیگری را جست‌وجو کنید."
+
+#. Template Name of the theme
+#: page-wide.php:3
+msgid "Wide"
+msgstr "عریض"
+
+#: sidebar.php:3
+msgid "RSS feed"
+msgstr "خوراک RSS"
+
+#: sidebar.php:4
+msgid "Follow new posts in your feed reader."
+msgstr "نوشته‌های تازه را در خوراک‌خوان خود دنبال کنید."
