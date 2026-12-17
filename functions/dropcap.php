@@ -13,16 +13,11 @@ function rebellion_dropcap( $content ) {
     return preg_replace_callback(
         '/^(\s*<p\b[^>]*>)(\p{L}\p{M}*)/u',
         static function ( $match ) {
-            $letters = array(
-                'ا' => 'الف', 'ج' => 'جیم', 'د' => 'دال', 'ذ' => 'ذال', 'س' => 'سین',
-                'ش' => 'شین', 'ص' => 'صاد', 'ض' => 'ضاد', 'ط' => 'طا', 'ظ' => 'ظا',
-                'ع' => 'عین', 'غ' => 'غین', 'ف' => 'فا', 'ق' => 'قاف', 'گ' => 'گاف',
-                'ل' => 'لام', 'م' => 'میم', 'ن' => 'نون', 'و' => 'واو',
-            );
-            $letter = $match[2];
-            $rtl = rebellion_is_rtl( $letter );
-            $cap = '<span class="firstletter"' . ( $rtl ? ' aria-hidden="true"' : '' ) . '>' . esc_html( $letters[ $letter ] ?? $letter ) . '</span>';
-            return $rtl ? $cap . $match[0] : $cap . $match[1];
+            // A floated initial breaks the joining and reading order of Arabic-script words.
+            if ( rebellion_is_rtl( $match[2] ) ) {
+                return $match[0];
+            }
+            return '<span class="firstletter" dir="ltr">' . esc_html( $match[2] ) . '</span>' . $match[1];
         },
         $content,
         1

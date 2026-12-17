@@ -32,13 +32,28 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 
 ## WordPress 7.2 changes
 
+### Compatibility and original design
+
 - Restored the original header and sidebar, including the bundled lamp photo. A saved header image URL still takes precedence.
 - Moved the header options to the WordPress Settings API without renaming the saved options.
-- Used WordPress hooks for document titles, site icons, feed links, styles, and scripts.
-- Reworked the mobile menu as a button and moved threaded replies and the comment form to WordPress APIs.
-- Updated gallery and featured-image output to use WordPress attachment functions.
+- Let WordPress supply document titles, the configured Site Icon, and feed links. The theme derives descriptions from site or post data and defers to supported SEO plugins.
+- Enqueued bundled styles and scripts through WordPress. Updated the gallery, featured images, comment form, and threaded replies to use core APIs.
+- Retained the Navigation Menu and Footer Menu assignments, sidebar widgets, and Wide page template.
 
-[Restoration PR #4](https://github.com/arazgray/rebellion/pull/4)
+### English and Persian
+
+- Persian keeps the same column widths as English, with articles on the right and the newsletter and widgets on the left.
+- Home starts at the right edge of the Persian navbar; the other links follow it leftward in keyboard order. On mobile the menu button follows the same direction and Escape closes the menu.
+- Fixed the tablet breakpoint where the navbar could extend outside the viewport.
+- Kept Persian words joined by leaving their initials inline. Latin drop caps are still available. The newsletter field comes before its submit button in both languages.
+- Theme labels follow **Site Language**; the Persian catalog and English and Persian demo files are included.
+
+### Screenshots and packaging
+
+- Verified both languages on WordPress 7.2 and PHP 8.5. The README and theme picker use new browser captures; the original screenshot and unmodified `lamp.jpg` are still bundled.
+- `style.css` records the theme version, requirements, and Araz Gray’s author details. The installable ZIP keeps the `rebellion/` directory.
+
+[Restoration #4](https://github.com/arazgray/rebellion/pull/4) · [Bilingual demos #5](https://github.com/arazgray/rebellion/pull/5)
 
 ## Author and license
 

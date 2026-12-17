@@ -1,0 +1,71 @@
+/* Keep the inherited Bootstrap geometry; mirror only the reading order. */
+@media (min-width: 992px) {
+    html[dir="rtl"] #rebellion-content > .container > :is(.posts, .sidebar) {
+        float: right;
+    }
+}
+
+@media (min-width: 768px) {
+    html[dir="rtl"] .navbar :is(.navbar-nav, .navbar-nav > li) {
+        float: right;
+    }
+
+    html[dir="rtl"] .navbar ul .first a {
+        padding-left: 10px;
+        padding-right: 0;
+    }
+}
+
+@media (width: 768px) {
+    .navbar .navbar-collapse {
+        position: static;
+        width: auto;
+        margin-inline: 0;
+        background: transparent;
+    }
+}
+
+@media (max-width: 767px) {
+    html[dir="rtl"] .navbar .navbar-toggle {
+        float: right;
+        margin: 4px 5px 4px 0;
+    }
+
+    html[dir="rtl"] .navbar .navbar-collapse {
+        inset-inline: 0;
+        margin-inline: 0;
+    }
+}
+
+.content .sidebar .subscribe-fields {
+    display: flex;
+}
+
+.content .sidebar .subscribe-fields .email {
+    min-inline-size: 0;
+}
+
+html[dir="rtl"] .content .sidebar .subscribe-fields .btn {
+    border-radius: 5px 0 0 5px;
+}
+
+html[dir="rtl"] .content .posts .navigation a {
+    float: none;
+    margin: 0 0 0 4px;
+    border-width: 1px 4px 1px 1px;
+}
+
+.content .posts .right .context .firstletter[dir="ltr"] {
+    float: left;
+    padding: 5px 10px 5px 0;
+}
+
+.content .posts .context :is(pre, .wp-block-table) {
+    max-inline-size: 100%;
+    overflow-x: auto;
+}
+
+.navbar :is(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+}

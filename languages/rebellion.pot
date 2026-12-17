@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-16T22:06:50+00:00\n"
-"Project-Id-Version: Rebellion 2.0.1\n"
+"POT-Creation-Date: 2026-12-17T06:37:04+00:00\n"
+"Project-Id-Version: Rebellion 2.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/rebellion\n"
 "X-Domain: rebellion\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -82,7 +82,7 @@ msgid "Your Name"
 msgstr ""
 
 #: comments.php:40
-#: sidebar.php:9
+#: sidebar.php:7
 msgid "Your Email"
 msgstr ""
 
@@ -99,15 +99,15 @@ msgstr ""
 msgid "Footer Menu"
 msgstr ""
 
-#: functions.php:37
+#: functions.php:38
 msgid "Sidebar"
 msgstr ""
 
-#: functions.php:58
+#: functions.php:63
 msgid "Read full article"
 msgstr ""
 
-#: functions.php:98
+#: functions.php:103
 msgid "Your comment is awaiting moderation"
 msgstr ""
 
@@ -192,14 +192,14 @@ msgstr ""
 msgid "RSS Feed"
 msgstr ""
 
-#: sidebar.php:5
+#: sidebar.php:4
 msgid "Enter your email address in the box below to join my private mail list. I'll send you new posts in minimalist way."
 msgstr ""
 
-#: sidebar.php:7
+#: sidebar.php:8
 msgid "Subscribe"
 msgstr ""
 
-#: sidebar.php:11
+#: sidebar.php:10
 msgid "No charge. Unsubscribe anytime."
 msgstr ""
