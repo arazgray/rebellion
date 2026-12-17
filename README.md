@@ -1,10 +1,10 @@
 # Rebellion
 
-Rebellion is a personal journal with a wide photo header, red accents, and a widget sidebar. This is the original screenshot, with the header photo from the original site.
+Rebellion is a personal journal with a wide photo header, red accents, and a widget sidebar.
 
-![Original Rebellion screenshot](screenshot.png)
+![Rebellion running on WordPress 7.2](docs/restored.png)
 
-[See the restored lamp header running on WordPress 7.2](docs/restored.png)
+[Original screenshot](docs/original-screenshot.jpg)
 
 ## Setup
 
