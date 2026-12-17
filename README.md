@@ -4,6 +4,8 @@ Rebellion is a personal journal with a wide photo header, red accents, and a wid
 
 ![Original Rebellion screenshot](screenshot.png)
 
+[See the restored lamp header running on WordPress 7.2](docs/restored.png)
+
 ## Setup
 
 Upload the Rebellion ZIP in **Appearance → Themes → Add New → Upload Theme**. If you’re upgrading, keep the theme directory named `rebellion` so WordPress retains its settings and menu assignments.
