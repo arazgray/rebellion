@@ -2,7 +2,8 @@
 defined( 'ABSPATH' ) || exit;
 
 function rebellion_options_menu() {
-    add_theme_page( 'Rebellion', 'Rebellion', 'manage_options', 'theme-panel', 'rebellion_options_page' );
+    $title = __( 'Theme Settings', 'rebellion' );
+    add_theme_page( $title, $title, 'manage_options', 'theme-panel', 'rebellion_options_page' );
 }
 add_action( 'admin_menu', 'rebellion_options_menu' );
 
@@ -15,12 +16,17 @@ function rebellion_options_register() {
 add_action( 'admin_init', 'rebellion_options_register' );
 
 function rebellion_options_page() {
+    if ( ! current_user_can( 'manage_options' ) ) {
+        return;
+    }
     ?>
     <div class="wrap">
-        <h1><?php esc_html_e( 'Rebellion Theme', 'rebellion' ); ?></h1>
+        <h1><?php esc_html_e( 'Theme Settings', 'rebellion' ); ?></h1>
+        <?php settings_errors(); ?>
         <form method="post" action="options.php">
             <?php settings_fields( 'rebellion_header' ); ?>
-            <table class="form-table">
+            <table class="form-table" role="presentation">
+                <?php Araz_Gray_Theme_Language::render_row( 'rebellion' ); ?>
                 <tr>
                     <th scope="row"><label for="title"><?php esc_html_e( 'Title', 'rebellion' ); ?></label></th>
                     <td><input class="regular-text" type="text" name="title" id="title" value="<?php echo esc_attr( get_option( 'title' ) ); ?>"></td>

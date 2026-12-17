@@ -20,15 +20,15 @@ Upload the Rebellion ZIP in **Appearance → Themes → Add New → Upload Theme
 
 This build was tested with WordPress 7.2 and PHP 8.5.
 
-Under **Appearance → Rebellion**, set the heading, description, contact button, and header image URL. The original lamp photograph is bundled and used when no background has been saved. An existing `background` setting still takes precedence.
+Under **Appearance → Theme Settings**, set the heading, description, contact button, and header image URL. The original lamp photograph is bundled and used when no background has been saved. An existing `background` setting still takes precedence.
 
 Assign menus to **Navigation Menu** and **Footer Menu**. Add widgets to **Sidebar**, or select **Wide** on a page to hide the sidebar. The original subscription form accepts signups when the Newsletter plugin is active.
 
-To switch between English and Persian, use **Settings → General → Site Language**. Post text and menu labels are edited separately.
+**Appearance → Theme Settings → Theme Language** offers English, فارسی, Türkçe, Azerbaijani, and <bdi lang="azb" dir="rtl">آذربایجان تۆرکجه‌سی</bdi>. The setting controls public-facing labels and layout direction, not the dashboard, posts, or custom menu labels. Choose **Use WordPress Site Language** to follow WordPress instead.
 
 ## Demo content
 
-On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content.xml) or [فارسی](demo/content-fa.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Site Language**, choose **Your latest posts** under **Settings → Reading**, and assign the imported menu to **Navigation Menu**.
+On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content.xml) or [فارسی](demo/content-fa.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Theme Language**, choose **Your latest posts** under **Settings → Reading**, and assign the imported menu to **Navigation Menu**.
 
 ## WordPress 7.2 changes
 
@@ -46,7 +46,7 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 - Home starts at the right edge of the Persian navbar; the other links follow it leftward in keyboard order. On mobile the menu button follows the same direction and Escape closes the menu.
 - Fixed the tablet breakpoint where the navbar could extend outside the viewport.
 - Kept Persian words joined by leaving their initials inline. Latin drop caps are still available. The newsletter field comes before its submit button in both languages.
-- Theme labels follow **Site Language**; the Persian catalog and English and Persian demo files are included.
+- The Persian catalog and both English and Persian demo files are included.
 
 ### Screenshots and packaging
 

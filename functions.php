@@ -1,6 +1,9 @@
 <?php
 defined( 'ABSPATH' ) || exit;
 
+require_once __DIR__ . '/functions/theme-language.php';
+Araz_Gray_Theme_Language::register( 'rebellion', __DIR__, 'rebellion_header' );
+
 foreach ( array( 'gallery', 'dropcap', 'lastupdate', 'tortl', 'status', 'rss', 'options' ) as $file ) {
     require get_template_directory() . '/functions/' . $file . '.php';
 }
@@ -65,7 +68,10 @@ function rebellion_continue_label() {
 
 function rebellion_post_details( $link_date = false ) {
     $location = get_post_meta( get_the_ID(), 'Location', true );
-    $date = rebellion_is_rtl( get_the_title() ) ? rebellion_persian_date( get_the_time( 'l,j,m,Y' ) ) : get_the_date( 'l, M jS, Y' );
+    $locale = determine_locale();
+    $date = 'fa_IR' === $locale
+        ? rebellion_persian_date( get_post_time( 'l,j,m,Y' ) )
+        : get_the_date( 'en_US' === $locale ? 'l, M jS, Y' : 'l, j F Y' );
     ?>
     <div class="meta">
         <span class="author"><?php echo esc_html( get_the_author() ); ?></span><br>
