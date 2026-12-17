@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-16T21:36:37+00:00\n"
-"Project-Id-Version: Rebellion 2.0.0\n"
+"POT-Creation-Date: 2026-12-16T22:06:50+00:00\n"
+"Project-Id-Version: Rebellion 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/rebellion\n"
 "X-Domain: rebellion\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css:7
-msgid "A personal journal with a full-width photo header, red accents, and a widget sidebar."
+msgid "The original Rebellion personal journal with a photo header, dual-script typography, and a widget sidebar."
 msgstr ""
 
 #. Author of the theme
@@ -39,89 +39,167 @@ msgstr ""
 msgid "https://arazgray.com/"
 msgstr ""
 
-#: comments.php:12
-#: comments.php:14
-msgid "Comments"
-msgstr "دیدگاه‌ها"
+#: 404.php:5
+#: archive.php:18
+#: index.php:21
+msgid "There's nothing here. Try search:"
+msgstr "چیزی اینجا نیست. جست‌وجو کنید:"
 
-#: footer.php:3
-#: functions.php:25
-msgid "Footer navigation"
+#: archive.php:14
+#: index.php:17
+#: search.php:12
+msgid "Next Posts"
+msgstr "نوشته‌های بعدی"
+
+#: archive.php:14
+#: index.php:17
+#: search.php:12
+msgid "Previous Posts"
+msgstr "نوشته‌های پیشین"
+
+#: attachment.php:21
+msgid "Image navigation"
+msgstr "پیمایش تصاویر"
+
+#: attachment.php:23
+msgid "Prev"
+msgstr "پیشین"
+
+#: attachment.php:24
+msgid "Next"
+msgstr "بعدی"
+
+#: comments.php:22
+msgid "Submit Comment"
+msgstr "ارسال دیدگاه"
+
+#: comments.php:28
+msgid "What do you think about this?"
+msgstr "نظر شما دربارهٔ این نوشته چیست؟"
+
+#: comments.php:34
+msgid "Your Name"
+msgstr "نام شما"
+
+#: comments.php:40
+#: sidebar.php:9
+msgid "Your Email"
+msgstr "ایمیل شما"
+
+#: footer.php:9
+msgid "No Copyright."
+msgstr "بدون حق نشر."
+
+#: functions.php:16
+#: header.php:31
+msgid "Navigation Menu"
+msgstr "فهرست پیمایش"
+
+#: functions.php:17
+msgid "Footer Menu"
 msgstr "فهرست پابرگ"
 
-#: functions.php:23
-#: header.php:29
-msgid "Primary navigation"
-msgstr "فهرست اصلی"
-
-#: functions.php:25
-msgid "Legacy top menu"
-msgstr "فهرست بالای نسخهٔ پیشین"
-
-#: functions.php:83
-#: sidebar.php:1
+#: functions.php:37
 msgid "Sidebar"
 msgstr "نوار کناری"
+
+#: functions.php:58
+msgid "Read full article"
+msgstr "خواندن متن کامل"
+
+#: functions.php:98
+msgid "Your comment is awaiting moderation"
+msgstr "دیدگاه شما در انتظار بررسی است"
+
+#: functions/options.php:20
+msgid "Rebellion Theme"
+msgstr "پوستهٔ Rebellion"
+
+#: functions/options.php:25
+msgid "Title"
+msgstr "عنوان"
+
+#: functions/options.php:29
+msgid "Description"
+msgstr "توضیحات"
+
+#: functions/options.php:33
+msgid "Contact button"
+msgstr "دکمهٔ تماس"
+
+#: functions/options.php:34
+msgid "Show on the home page"
+msgstr "نمایش در صفحهٔ نخست"
+
+#: functions/options.php:37
+msgid "Header Background"
+msgstr "تصویر پس‌زمینهٔ سربرگ"
+
+#. translators: 1: Number of words, 2: Year of the first post.
+#: functions/status.php:24
+#, php-format
+msgid "%1$s word since %2$s."
+msgid_plural "%1$s words since %2$s."
+msgstr[0] "%1$s واژه از سال %2$s."
+msgstr[1] "%1$s واژه از سال %2$s."
 
 #: header.php:10
 msgid "Skip to content"
 msgstr "رفتن به محتوا"
 
-#: header.php:25
-msgid "Contact me"
+#: header.php:20
+msgid "Contact Me"
 msgstr "تماس با من"
 
-#: header.php:33
+#: header.php:23
+msgid "Articles"
+msgstr "نوشته‌ها"
+
+#: header.php:25
+msgid "Where there's a will, there's a way"
+msgstr "خواستن توانستن است"
+
+#: header.php:34
+msgid "Menu"
+msgstr "فهرست"
+
+#: header.php:40
 msgid "Home"
 msgstr "خانه"
 
-#. translators: %s: The visitor's search term.
-#: index.php:16
-#, php-format
-msgid "Search results for: %s"
-msgstr "نتایج جست‌وجوی: %s"
-
-#: index.php:27
-msgid "Untitled"
-msgstr "بدون عنوان"
-
-#: index.php:41
-msgid "Read full article"
-msgstr "خواندن متن کامل"
-
-#: index.php:75
-msgid "Image navigation"
-msgstr "پیمایش تصاویر"
-
-#: index.php:76
-msgid "Previous image"
-msgstr "تصویر پیشین"
-
-#: index.php:77
-msgid "Next image"
-msgstr "تصویر بعدی"
-
-#: index.php:88
-msgid "Page not found"
-msgstr "صفحه پیدا نشد"
-
-#: index.php:88
-msgid "Nothing here yet"
-msgstr "هنوز نوشته‌ای نیست"
-
-#: index.php:90
-msgid "Try searching for something else."
-msgstr "عبارت دیگری را جست‌وجو کنید."
-
 #. Template Name of the theme
-#: page-wide.php:3
+#: page-wide.php:2
 msgid "Wide"
 msgstr "عریض"
 
+#: search.php:15
+msgid "Results"
+msgstr "نتایج"
+
+#: search.php:16
+msgid "Not found! Try another search:"
+msgstr "چیزی پیدا نشد. عبارت دیگری را جست‌وجو کنید:"
+
+#: searchform.php:2
+msgid "Type keywords & press Enter"
+msgstr "عبارتی بنویسید و کلید ورود را بزنید"
+
+#: searchform.php:2
+msgid "Search"
+msgstr "جست‌وجو"
+
 #: sidebar.php:3
-msgid "RSS feed"
+msgid "RSS Feed"
 msgstr "خوراک RSS"
 
-#: sidebar.php:4
-msgid "Follow new posts in your feed reader."
-msgstr "نوشته‌های تازه را در خوراک‌خوان خود دنبال کنید."
+#: sidebar.php:5
+msgid "Enter your email address in the box below to join my private mail list. I'll send you new posts in minimalist way."
+msgstr "برای عضویت در خبرنامه، نشانی ایمیل خود را در کادر زیر وارد کنید. نوشته‌های تازه را برایتان می‌فرستم."
+
+#: sidebar.php:7
+msgid "Subscribe"
+msgstr "عضویت"
+
+#: sidebar.php:11
+msgid "No charge. Unsubscribe anytime."
+msgstr "رایگان است؛ هر زمان بخواهید می‌توانید لغو عضویت کنید."

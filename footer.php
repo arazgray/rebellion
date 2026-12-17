@@ -1,14 +1,16 @@
-<footer class="shell site-footer">
-	<?php if ( has_nav_menu( 'bottom' ) ) : ?>
-		<nav aria-label="<?php esc_attr_e( 'Footer navigation', 'rebellion' ); ?>">
-			<?php wp_nav_menu( array( 'theme_location' => 'bottom', 'container' => false, 'depth' => 1 ) ); ?>
-		</nav>
-	<?php endif; ?>
-	<p>
-		<img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/nazar-amulet.png' ) ); ?>" alt="" width="36" height="36" loading="lazy">
-		<a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo( 'name' ); ?></a>
-	</p>
-</footer>
-<?php wp_footer(); ?>
+            <div class="footer clearfix col-lg-24 col-md-24 col-sm-24">
+                <ul class="footer-menu">
+                    <?php foreach ( rebellion_menu_items( 'bottom' ) as $item ) : ?>
+                        <li><a href="<?php echo esc_url( $item->url ); ?>"><?php echo esc_html( $item->title ); ?></a></li>
+                    <?php endforeach; ?>
+                </ul>
+                <div class="copyright">
+                    <img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/nazar-amulet.png' ) ); ?>" alt="">
+                    <?php esc_html_e( 'No Copyright.', 'rebellion' ); ?> <i><?php echo esc_html( rebellion_word_count() ); ?></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <?php wp_footer(); ?>
 </body>
 </html>

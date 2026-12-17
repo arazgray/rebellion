@@ -1,46 +1,54 @@
-<!doctype html>
+<!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
-	<meta charset="<?php bloginfo( 'charset' ); ?>">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<?php wp_head(); ?>
+    <meta charset="<?php bloginfo( 'charset' ); ?>">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
-<?php wp_body_open(); ?>
-<a class="screen-reader-text" href="#main"><?php esc_html_e( 'Skip to content', 'rebellion' ); ?></a>
-<header class="hero<?php echo is_front_page() ? ' hero-home' : ''; ?>">
-	<div class="shell hero-info">
-		<?php the_custom_logo(); ?>
-		<?php if ( is_front_page() && is_home() ) : ?>
-			<h1 class="site-name"><?php bloginfo( 'name' ); ?></h1>
-		<?php else : ?>
-			<p class="site-name"><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php bloginfo( 'name' ); ?></a></p>
-		<?php endif; ?>
-		<?php if ( is_front_page() ) : ?>
-			<p class="site-description" dir="auto"><?php bloginfo( 'description' ); ?></p>
-			<?php
-			$contact = get_page_by_path( 'contact' );
-			if ( $contact && 'publish' === $contact->post_status ) :
-				?>
-				<a class="button" href="<?php echo esc_url( get_permalink( $contact ) ); ?>"><?php esc_html_e( 'Contact me', 'rebellion' ); ?></a>
-			<?php endif; ?>
-		<?php endif; ?>
-	</div>
-	<nav class="site-nav" aria-label="<?php esc_attr_e( 'Primary navigation', 'rebellion' ); ?>">
-		<div class="shell">
-			<a class="home-link" href="<?php echo esc_url( home_url( '/' ) ); ?>"<?php echo is_front_page() ? ' aria-current="page"' : ''; ?>>
-				<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2 12h3v9h5v-6h4v6h5v-9h3z"/></svg>
-				<span class="screen-reader-text"><?php esc_html_e( 'Home', 'rebellion' ); ?></span>
-			</a>
-			<?php
-			wp_nav_menu(
-				array(
-					'theme_location' => has_nav_menu( 'primary' ) ? 'primary' : 'top',
-					'container'      => false,
-					'depth'          => 2,
-				)
-			);
-			?>
-		</div>
-	</nav>
-</header>
+    <?php wp_body_open(); ?>
+    <a class="sr-only sr-only-focusable" href="#rebellion-content"><?php esc_html_e( 'Skip to content', 'rebellion' ); ?></a>
+    <?php $background = esc_url_raw( (string) rebellion_header_background(), array( 'http', 'https' ) ); ?>
+    <div class="header<?php echo is_home() ? ' home' : ''; ?>"<?php if ( $background ) : ?> style="<?php echo esc_attr( 'background-image: url("' . str_replace( array( '"', '\\' ), array( '%22', '%5C' ), $background ) . '");' ); ?>"<?php endif; ?>>
+        <div class="info container">
+            <h1><?php echo esc_html( get_option( 'title' ) ?: get_bloginfo( 'name' ) ); ?></h1>
+            <?php if ( is_home() ) : ?>
+                <span class="description">
+                    <?php echo wp_kses_post( get_option( 'description' ) ?: get_bloginfo( 'description' ) ); ?>
+                </span>
+                <?php if ( get_option( 'contact' ) ) : ?>
+                    <a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>" class="btn btn-contact"><?php esc_html_e( 'Contact Me', 'rebellion' ); ?></a>
+                <?php endif; ?>
+            <?php elseif ( is_single() ) : ?>
+                <h2><?php esc_html_e( 'Articles', 'rebellion' ); ?></h2>
+            <?php elseif ( is_search() || is_archive() ) : ?>
+                <h2><?php esc_html_e( "Where there's a will, there's a way", 'rebellion' ); ?></h2>
+            <?php else : ?>
+                <h2 dir="auto"><?php single_post_title(); ?></h2>
+            <?php endif; ?>
+        </div>
+    </div>
+    <nav class="navbar navbar-inverse" aria-label="<?php esc_attr_e( 'Navigation Menu', 'rebellion' ); ?>">
+      <div class="container container-fluid">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" aria-controls="resnavbar" aria-expanded="false" aria-label="<?php esc_attr_e( 'Menu', 'rebellion' ); ?>">
+            <i class="icon-menu" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="resnavbar">
+          <ul class="nav navbar-nav">
+            <li class="navitem first<?php echo is_home() ? ' active' : ''; ?>"><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><i class="icon-home" aria-hidden="true"></i><span class="sr-only"><?php esc_html_e( 'Home', 'rebellion' ); ?></span></a></li>
+            <?php foreach ( rebellion_menu_items( 'top' ) as $item ) : ?>
+                <?php $active = is_singular() && (int) $item->object_id === get_queried_object_id(); ?>
+                <li class="navitem<?php echo $active ? ' active' : ''; ?>">
+                    <a href="<?php echo esc_url( $item->url ); ?>"<?php echo $active ? ' aria-current="page"' : ''; ?>>
+                        <?php echo esc_html( $item->title ); ?> <span><?php echo esc_html( $item->description ); ?></span>
+                    </a>
+                </li>
+            <?php endforeach; ?>
+           </ul>
+        </div>
+      </div>
+    </nav>
+      <div class="content" id="rebellion-content" tabindex="-1">
+        <div class="container">
