@@ -22,8 +22,9 @@ add_action( 'after_setup_theme', 'rebellion_setup' );
 function rebellion_assets() {
     $version = wp_get_theme( get_template() )->get( 'Version' );
     wp_enqueue_style( 'rebellion', get_template_directory_uri() . '/style.css', array(), $version );
+    wp_enqueue_style( 'rebellion-layout', get_template_directory_uri() . '/assets/css/layout.css', array( 'rebellion' ), $version );
     if ( is_child_theme() ) {
-        wp_enqueue_style( 'rebellion-child', get_stylesheet_uri(), array( 'rebellion' ), wp_get_theme()->get( 'Version' ) );
+        wp_enqueue_style( 'rebellion-child', get_stylesheet_uri(), array( 'rebellion-layout' ), wp_get_theme()->get( 'Version' ) );
     }
     wp_enqueue_script( 'rebellion-navigation', get_theme_file_uri( 'assets/js/navigation.js' ), array(), $version, true );
     if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
