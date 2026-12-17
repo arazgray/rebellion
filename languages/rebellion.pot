@@ -8,10 +8,9 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T06:37:04+00:00\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
 "Project-Id-Version: Rebellion 2.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/rebellion\n"
-"X-Domain: rebellion\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
@@ -90,48 +89,50 @@ msgstr ""
 msgid "No Copyright."
 msgstr ""
 
-#: functions.php:16
+#: functions.php:19
 #: header.php:31
 msgid "Navigation Menu"
 msgstr ""
 
-#: functions.php:17
+#: functions.php:20
 msgid "Footer Menu"
 msgstr ""
 
-#: functions.php:38
+#: functions.php:41
 msgid "Sidebar"
 msgstr ""
 
-#: functions.php:63
+#: functions.php:66
 msgid "Read full article"
 msgstr ""
 
-#: functions.php:103
+#: functions.php:109
 msgid "Your comment is awaiting moderation"
 msgstr ""
 
-#: functions/options.php:20
-msgid "Rebellion Theme"
+#: functions/options.php:5
+#: functions/options.php:24
+#: functions/theme-language.php:43
+msgid "Theme Settings"
 msgstr ""
 
-#: functions/options.php:25
+#: functions/options.php:31
 msgid "Title"
 msgstr ""
 
-#: functions/options.php:29
+#: functions/options.php:35
 msgid "Description"
 msgstr ""
 
-#: functions/options.php:33
+#: functions/options.php:39
 msgid "Contact button"
 msgstr ""
 
-#: functions/options.php:34
+#: functions/options.php:40
 msgid "Show on the home page"
 msgstr ""
 
-#: functions/options.php:37
+#: functions/options.php:43
 msgid "Header Background"
 msgstr ""
 
@@ -142,6 +143,22 @@ msgid "%1$s word since %2$s."
 msgid_plural "%1$s words since %2$s."
 msgstr[0] ""
 msgstr[1] ""
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr ""
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr ""
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr ""
+
+#: functions/theme-language.php:89
+msgid "Changes the public theme interface and text direction. The dashboard and your content are not changed."
+msgstr ""
 
 #: header.php:10
 msgid "Skip to content"
