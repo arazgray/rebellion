@@ -2,7 +2,15 @@
 
 Rebellion is a personal journal with a wide photo header, red accents, and a widget sidebar.
 
-![Rebellion running on WordPress 7.2](docs/restored.png)
+## Screenshots
+
+### English (LTR)
+
+![Rebellion in English on WordPress 7.2](docs/restored.png)
+
+### فارسی (RTL)
+
+![Rebellion in Persian on WordPress 7.2](docs/restored-fa.png)
 
 [Original screenshot](docs/original-screenshot.jpg)
 
@@ -18,7 +26,19 @@ Assign menus to **Navigation Menu** and **Footer Menu**. Add widgets to **Sideba
 
 To switch between English and Persian, use **Settings → General → Site Language**. Post text and menu labels are edited separately.
 
-For a test site, import the sample posts from [`demo/content.xml`](demo/content.xml) under **Tools → Import → WordPress**.
+## Demo content
+
+On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content.xml) or [فارسی](demo/content-fa.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Site Language**, choose **Your latest posts** under **Settings → Reading**, and assign the imported menu to **Navigation Menu**.
+
+## WordPress 7.2 changes
+
+- Restored the original header and sidebar, including the bundled lamp photo. A saved header image URL still takes precedence.
+- Moved the header options to the WordPress Settings API without renaming the saved options.
+- Used WordPress hooks for document titles, site icons, feed links, styles, and scripts.
+- Reworked the mobile menu as a button and moved threaded replies and the comment form to WordPress APIs.
+- Updated gallery and featured-image output to use WordPress attachment functions.
+
+[Restoration PR #4](https://github.com/arazgray/rebellion/pull/4)
 
 ## Author and license
 
