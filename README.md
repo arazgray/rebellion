@@ -14,7 +14,7 @@ This build was tested with WordPress 7.2 and PHP 8.5.
 
 Under **Appearance → Rebellion**, set the heading, description, contact button, and header image URL. The original lamp photograph is bundled and used when no background has been saved. An existing `background` setting still takes precedence.
 
-Assign menus to **Navigation Menu** and **Footer Menu**. Add widgets to **Sidebar**, or select **Wide** on a page to hide the sidebar. The subscription form is shown when the Newsletter plugin is active.
+Assign menus to **Navigation Menu** and **Footer Menu**. Add widgets to **Sidebar**, or select **Wide** on a page to hide the sidebar. The original subscription form accepts signups when the Newsletter plugin is active.
 
 To switch between English and Persian, use **Settings → General → Site Language**. Post text and menu labels are edited separately.
 

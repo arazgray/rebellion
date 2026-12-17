@@ -17,13 +17,13 @@
  7. WordPress will then import each of the posts, pages, comments, categories, etc.
     contained in this file into your site.
 -->
-<!-- generator="WordPress/7.2" created="2026-12-16 22:32" -->
+<!-- generator="WordPress/7.2" created="2026-12-17 04:27" -->
 <rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
   <channel>
 <title>Araz Gray</title>
 <link>https://example.test</link>
 <description>A notebook for things I make, read, and find on the way home. Design, code, and the occasional late-night walk.</description>
-<pubDate>Wed, 16 Dec 2026 22:32:51 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 04:27:04 +0000</pubDate>
 <language>en-US</language>
 <wp:wxr_version>1.2</wp:wxr_version>
 <wp:base_site_url>https://example.test</wp:base_site_url>
@@ -59,7 +59,7 @@
   <wp:tag_name><![CDATA[Notebook]]></wp:tag_name>
 </wp:tag>
 <wp:term>
-  <wp:term_id>40</wp:term_id>
+  <wp:term_id>41</wp:term_id>
   <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
   <wp:term_slug>theme-studio</wp:term_slug>
   <wp:term_name><![CDATA[Theme Studio]]></wp:term_name>
@@ -93,7 +93,7 @@
   <wp:term_name><![CDATA[Notebook]]></wp:term_name>
 </wp:term>
 <wp:term>
-  <wp:term_id>40</wp:term_id>
+  <wp:term_id>41</wp:term_id>
   <wp:term_taxonomy>nav_menu</wp:term_taxonomy>
   <wp:term_slug>theme-studio</wp:term_slug>
   <wp:term_name><![CDATA[Theme Studio]]></wp:term_name>
@@ -123,7 +123,7 @@
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">A lamp outside the old station comes on a little before dark. I took the long way home to see it again. By the time the shop shutters came down, the whole block had turned blue except for that one square of amber.</p><!-- /wp:paragraph --><!-- wp:paragraph --><p dir="auto">I keep these notes here so I can find them again later.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>334</wp:post_id>
+  <wp:post_id>343</wp:post_id>
   <wp:post_date>2026-11-21 10:00:00</wp:post_date>
   <wp:post_date_gmt>2026-11-21 10:00:00</wp:post_date_gmt>
   <wp:post_modified>2026-11-21 10:00:00</wp:post_modified>
@@ -149,13 +149,13 @@
     <wp:meta_value><![CDATA[1]]></wp:meta_value>
   </wp:postmeta>
   <wp:comment>
-    <wp:comment_id>36</wp:comment_id>
+    <wp:comment_id>37</wp:comment_id>
     <wp:comment_author><![CDATA[Sara]]></wp:comment_author>
     <wp:comment_author_email>sara@example.test</wp:comment_author_email>
     <wp:comment_author_url/>
     <wp:comment_author_IP/>
-    <wp:comment_date>2026-12-16 22:32:51</wp:comment_date>
-    <wp:comment_date_gmt>2026-12-16 22:32:51</wp:comment_date_gmt>
+    <wp:comment_date>2026-12-17 04:27:03</wp:comment_date>
+    <wp:comment_date_gmt>2026-12-17 04:27:03</wp:comment_date_gmt>
     <wp:comment_content><![CDATA[I read this twice. Thanks for putting it here.]]></wp:comment_content>
     <wp:comment_approved>1</wp:comment_approved>
     <wp:comment_type>comment</wp:comment_type>
@@ -172,7 +172,7 @@
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">I spent a Sunday deleting tools I hadn’t opened in a year. The ones that survived fit in a single folder.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>335</wp:post_id>
+  <wp:post_id>344</wp:post_id>
   <wp:post_date>2026-11-17 10:00:00</wp:post_date>
   <wp:post_date_gmt>2026-11-17 10:00:00</wp:post_date_gmt>
   <wp:post_modified>2026-11-17 10:00:00</wp:post_modified>
@@ -207,7 +207,7 @@
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">Three hours, a paper cup of tea, and a window that was mostly a mirror.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>336</wp:post_id>
+  <wp:post_id>345</wp:post_id>
   <wp:post_date>2026-11-09 10:00:00</wp:post_date>
   <wp:post_date_gmt>2026-11-09 10:00:00</wp:post_date_gmt>
   <wp:post_modified>2026-11-09 10:00:00</wp:post_modified>
@@ -236,17 +236,17 @@
 <item>
   <title><![CDATA[About]]></title>
   <link>https://example.test/about/</link>
-  <pubDate>Wed, 16 Dec 2026 22:32:51 +0000</pubDate>
+  <pubDate>Thu, 17 Dec 2026 04:27:03 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/about/</guid>
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">A notebook for things I make, read, and find on the way home. Design, code, and the occasional late-night walk.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>337</wp:post_id>
-  <wp:post_date>2026-12-16 22:32:51</wp:post_date>
-  <wp:post_date_gmt>2026-12-16 22:32:51</wp:post_date_gmt>
-  <wp:post_modified>2026-12-16 22:32:51</wp:post_modified>
-  <wp:post_modified_gmt>2026-12-16 22:32:51</wp:post_modified_gmt>
+  <wp:post_id>346</wp:post_id>
+  <wp:post_date>2026-12-17 04:27:03</wp:post_date>
+  <wp:post_date_gmt>2026-12-17 04:27:03</wp:post_date_gmt>
+  <wp:post_modified>2026-12-17 04:27:03</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-17 04:27:03</wp:post_modified_gmt>
   <wp:comment_status>closed</wp:comment_status>
   <wp:ping_status>closed</wp:ping_status>
   <wp:post_name>about</wp:post_name>
@@ -260,17 +260,17 @@
 <item>
   <title><![CDATA[Work]]></title>
   <link>https://example.test/work/</link>
-  <pubDate>Wed, 16 Dec 2026 22:32:51 +0000</pubDate>
+  <pubDate>Thu, 17 Dec 2026 04:27:03 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/work/</guid>
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">A notebook for things I make, read, and find on the way home. Design, code, and the occasional late-night walk.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>339</wp:post_id>
-  <wp:post_date>2026-12-16 22:32:51</wp:post_date>
-  <wp:post_date_gmt>2026-12-16 22:32:51</wp:post_date_gmt>
-  <wp:post_modified>2026-12-16 22:32:51</wp:post_modified>
-  <wp:post_modified_gmt>2026-12-16 22:32:51</wp:post_modified_gmt>
+  <wp:post_id>348</wp:post_id>
+  <wp:post_date>2026-12-17 04:27:03</wp:post_date>
+  <wp:post_date_gmt>2026-12-17 04:27:03</wp:post_date_gmt>
+  <wp:post_modified>2026-12-17 04:27:03</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-17 04:27:03</wp:post_modified_gmt>
   <wp:comment_status>closed</wp:comment_status>
   <wp:ping_status>closed</wp:ping_status>
   <wp:post_name>work</wp:post_name>
@@ -284,17 +284,17 @@
 <item>
   <title><![CDATA[Contact]]></title>
   <link>https://example.test/contact/</link>
-  <pubDate>Wed, 16 Dec 2026 22:32:51 +0000</pubDate>
+  <pubDate>Thu, 17 Dec 2026 04:27:03 +0000</pubDate>
   <dc:creator>theme-studio</dc:creator>
   <guid isPermaLink="false">https://example.test/contact/</guid>
   <description/>
   <content:encoded><![CDATA[<!-- wp:paragraph --><p dir="auto">A notebook for things I make, read, and find on the way home. Design, code, and the occasional late-night walk.</p><!-- /wp:paragraph -->]]></content:encoded>
   <excerpt:encoded><![CDATA[]]></excerpt:encoded>
-  <wp:post_id>341</wp:post_id>
-  <wp:post_date>2026-12-16 22:32:51</wp:post_date>
-  <wp:post_date_gmt>2026-12-16 22:32:51</wp:post_date_gmt>
-  <wp:post_modified>2026-12-16 22:32:51</wp:post_modified>
-  <wp:post_modified_gmt>2026-12-16 22:32:51</wp:post_modified_gmt>
+  <wp:post_id>350</wp:post_id>
+  <wp:post_date>2026-12-17 04:27:03</wp:post_date>
+  <wp:post_date_gmt>2026-12-17 04:27:03</wp:post_date_gmt>
+  <wp:post_modified>2026-12-17 04:27:03</wp:post_modified>
+  <wp:post_modified_gmt>2026-12-17 04:27:03</wp:post_modified_gmt>
   <wp:comment_status>closed</wp:comment_status>
   <wp:ping_status>closed</wp:ping_status>
   <wp:post_name>contact</wp:post_name>
